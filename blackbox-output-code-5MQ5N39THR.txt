@@ -1,0 +1,42 @@
+import React, { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Button, Card } from '@shadcn/ui';
+
+function InteractiveGame() {
+  const [score, setScore] = useState(0);
+  const [gameOver, setGameOver] = useState(false);
+  const [message, setMessage] = useState('');
+
+  const handleAnswer = (points, msg) => {
+    setScore(score + points);
+    setMessage(msg);
+    setGameOver(true);
+  };
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="p-8"
+    >
+      <h1 className="text-3xl font-bold text-soft-orange mb-4">Game Interaktif</h1>
+      {!gameOver ? (
+        <Card>
+          <CardContent>
+            <p>Kamu adalah petani yang mengalami kekeringan. Pilih tindakanmu agar tetap bisa memenuhi kebutuhan pangan keluarga.</p>
+            <Button onClick={() => handleAnswer(10, 'Bagus! Menanam tanaman tahan kering membantu ketahanan pangan.')}>Tanam tanaman tahan kering</Button>
+            <Button onClick={() => handleAnswer(0, 'Kurang baik. Ini bisa memperburuk situasi.')}>Jual semua tanaman</Button>
+          </CardContent>
+        </Card>
+      ) : (
+        <div>
+          <p>Skor kamu: {score}</p>
+          <p>{message}</p>
+        </div>
+      )}
+    </motion.div>
+  );
+}
+
+export default InteractiveGame;

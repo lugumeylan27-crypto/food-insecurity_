@@ -1,0 +1,47 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { Button } from '@shadcn/ui';  // Dari shadcn/ui
+import { motion } from 'framer-motion';
+
+// Gambar placeholder (ganti dengan URL gambar asli)
+const images = [
+  'https://example.com/stok-makanan.jpg',  // Stok makanan dunia
+  'https://example.com/keluarga-makan.jpg', // Keluarga makan bersama
+  'https://example.com/panen.jpg',          // Panen
+];
+
+function Home() {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="p-8 text-center"
+    >
+      <h1 className="text-4xl font-bold text-soft-orange mb-6">
+        Kenali Food Insecurity dan Ketahanan Pangan
+      </h1>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        {images.map((img, index) => (
+          <img key={index} src={img} alt={`Ilustrasi ${index + 1}`} className="w-full h-48 object-cover rounded" />
+        ))}
+      </div>
+      <div className="space-y-4">
+        <Link to="/intro">
+          <Button className="bg-soft-orange hover:bg-orange-500 w-full">Apa Itu Food Insecurity?</Button>
+        </Link>
+        <Link to="/game">
+          <Button className="bg-soft-orange hover:bg-orange-500 w-full">Game Interaktif</Button>
+        </Link>
+        <Link to="/quiz">
+          <Button className="bg-soft-orange hover:bg-orange-500 w-full">Kuis Gizi</Button>
+        </Link>
+        <Link to="/videos">
+          <Button className="bg-soft-orange hover:bg-orange-500 w-full">Video Edukasi</Button>
+        </Link>
+      </div>
+    </motion.div>
+  );
+}
+
+export default Home;

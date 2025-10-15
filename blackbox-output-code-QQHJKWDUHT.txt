@@ -1,0 +1,1 @@
+npm install react-router-dom tailwindcss postcss autoprefixer @shadcn/ui framer-motion

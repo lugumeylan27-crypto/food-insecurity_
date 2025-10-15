@@ -1,0 +1,10 @@
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        'soft-green': '#A8E6CE',  // Hijau lembut
+        'soft-orange': '#FFB347', // Oranye lembut
+      },
+    },
+  },
+};

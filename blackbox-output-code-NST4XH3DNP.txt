@@ -1,0 +1,26 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+
+// Gambar placeholder
+const images = ['https://example.com/petani.jpg', 'https://example.com/panen.jpg'];
+
+function EducationalVideos() {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="p-8"
+    >
+      <h1 className="text-3xl font-bold text-soft-orange mb-4">Video dan Gambar Edukasi</h1>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/1MZx3c1mTAA" title="FAO Food Security Basics"></iframe>
+      <div className="grid grid-cols-2 gap-4 mt-4">
+        {images.map((img, index) => (
+          <img key={index} src={img} alt={`Gambar ${index + 1}`} className="w-full h-48 object-cover rounded" />
+        ))}
+      </div>
+    </motion.div>
+  );
+}
+
+export default EducationalVideos;

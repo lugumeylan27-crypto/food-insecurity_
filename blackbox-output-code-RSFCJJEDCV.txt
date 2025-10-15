@@ -1,0 +1,45 @@
+import React, { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Button, Card } from '@shadcn/ui';
+
+const questions = [
+  { q: 'Apa itu gizi seimbang?', options: ['Makan banyak nasi', 'Campuran karbohidrat, protein, vitamin'], answer: 1 },
+  // Tambahkan 4-5 pertanyaan lainnya
+];
+
+function NutritionQuiz() {
+  const [currentQuestion, setCurrentQuestion] = useState(0);
+  const [score, setScore] = useState(0);
+  const [quizOver, setQuizOver] = useState(false);
+
+  const handleAnswer = (index) => {
+    if (index === questions[currentQuestion].answer) setScore(score + 1);
+    if (currentQuestion < questions.length - 1) setCurrentQuestion(currentQuestion + 1);
+    else setQuizOver(true);
+  };
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="p-8"
+    >
+      <h1 className="text-3xl font-bold text-soft-orange mb-4">Kuis Gizi</h1>
+      {quizOver ? (
+        <p>Hebat! Kamu Pahlawan Pangan! Skor: {score}/{questions.length}</p>
+      ) : (
+        <Card>
+          <CardContent>
+            <p>{questions[currentQuestion].q}</p>
+            {questions[currentQuestion].options.map((opt, index) => (
+              <Button key={index} onClick={() => handleAnswer(index)}>{opt}</Button>
+            ))}
+          </CardContent>
+        </Card>
+      )}
+    </motion.div>
+  );
+}
+
+export default NutritionQuiz;

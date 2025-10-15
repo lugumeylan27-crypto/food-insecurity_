@@ -1,0 +1,40 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import { Card, CardContent, CardHeader, CardTitle } from '@shadcn/ui';  // Dari shadcn/ui
+
+// Gambar placeholder
+const images = [
+  'https://example.com/grafik-ketahanan.jpg',  // Grafik ketahanan pangan
+  'https://example.com/keluarga-terdampak.jpg', // Contoh keluarga terdampak
+];
+
+function IntroFoodInsecurity() {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="p-8"
+    >
+      <h1 className="text-3xl font-bold text-soft-orange mb-4">Pengantar Food Insecurity</h1>
+      <Card className="mb-6">
+        <CardHeader>
+          <CardTitle>Pengertian Food Insecurity</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <p>Food insecurity adalah kondisi di mana akses terhadap makanan bergizi terancam, baik secara kuantitas maupun kualitas.</p>
+          <p>Macam-macamnya: Kronis (berlangsung lama), Transien (sementara), dan Musiman (terkait musim).</p>
+          <p>Dampaknya: Menyebabkan masalah kesehatan seperti malnutrisi dan gangguan ekonomi seperti kemiskinan.</p>
+          <p>Manfaat memahaminya: Membantu masyarakat mengambil langkah preventif untuk ketahanan pangan.</p>
+        </CardContent>
+      </Card>
+      <div className="grid grid-cols-2 gap-4">
+        {images.map((img, index) => (
+          <img key={index} src={img} alt={`Ilustrasi ${index + 1}`} className="w-full h-48 object-cover rounded" />
+        ))}
+      </div>
+    </motion.div>
+  );
+}
+
+export default IntroFoodInsecurity;
