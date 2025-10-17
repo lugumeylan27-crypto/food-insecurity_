@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Food Insecurity</title>
+    <style>
+        /* CSS untuk desain soft dan menarik */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #F5F5F5; /* Latar putih lembut */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        
+        header {
+            background: linear-gradient(to right, #FFB6C1, #AEC6CF); /* Gradasi pink soft ke biru soft */
+            padding: 20px;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1s ease-in;
+        }
+        
+        nav {
+            background-color: #AEC6CF; /* Biru soft */
+            padding: 10px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            animation: slideIn 1s ease-in;
+        }
+        
+        h1, h2 {
+            color: #AEC6CF; /* Biru soft untuk judul */
+        }
+        
+        h3 {
+            color: #FFB6C1; /* Pink soft untuk subjudul */
+        }
+        
+        img {
+            max-width: 100%;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        
+        .infografis {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        
+        button {
+            background-color: #FFB6C1; /* Pink soft */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        button:hover {
+            background-color: #AEC6CF; /* Berubah ke biru soft saat hover */
+        }
+        
+        /* Animasi sederhana */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        /* Styling untuk game kuis */
+        .quiz-container {
+            background-color: #AEC6CF; /* Biru soft */
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+        }
+        
+        .quiz-question {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        
+        .quiz-options button {
+            margin: 5px;
+            background-color: white;
+            color: #AEC6CF;
+        }
+        
+        .quiz-feedback {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Edukasi Food Insecurity</h1>
+        <p>Belajar tentang ketidakamanan pangan dengan cara interaktif dan menyenangkan!</p>
+    </header>
+    
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#pengertian">Pengertian</a>
+        <a href="#penyebab">Penyebab</a>
+        <a href="#gejala">Gejala</a>
+        <a href="#pencegahan">Pencegahan</a>
+        <a href="#penanganan">Penanganan</a>
+        <a href="#lainnya">Lainnya</a>
+        <a href="#game">Game Kuis</a>
+    </nav>
+    
+    <section id="home">
+        <h2>Selamat Datang!</h2>
+        <p>Aplikasi ini membantu Anda memahami food insecurity, isu global yang memengaruhi jutaan orang. Jelajahi bagian edukasi untuk pengetahuan lengkap, lalu uji diri Anda di game kuis di akhir.</p>
+        <img src="https://source.unsplash.com/600x300/?food-insecurity" alt="Ilustrasi Food Insecurity">
+    </section>
+    
+    <section id="pengertian">
+        <h2>Pengertian Food Insecurity</h2>
+        <p>Food insecurity adalah kondisi di mana seseorang atau keluarga tidak memiliki akses yang konsisten terhadap makanan yang cukup, aman, dan bergizi untuk memenuhi kebutuhan hidup sehat. Menurut FAO (Food and Agriculture Organization), ini melibatkan ketidakpastian dalam mendapatkan makanan karena faktor ekonomi, sosial, atau lingkungan. Ini bukan hanya soal kelaparan, tapi juga kualitas makanan yang memengaruhi kesehatan jangka panjang.</p>
+        <div class="infografis">
+            <img src="https://source.unsplash.com/400x200/?definition-food" alt="Infografis Pengertian">
+        </div>
+        <button onclick="alert('Ingin tahu lebih dalam? Klik untuk video!')">Tonton Video Penjelasan</button> <!-- Ganti dengan embed video -->
+    </section>
+    
+    <section id="penyebab">
+        <h2>Penyebab Food Insecurity</h2>
+        <p>Penyebab utama food insecurity meliputi:</p>
+        <ul>
+            <li><strong>Kemiskinan:</strong> Orang miskin sering tidak mampu membeli makanan berkualitas.</li>
+            <li><strong>Konflik dan Perang:</strong> Wilayah konflik menghancurkan pertanian dan rantai pasok makanan.</li>
+            <li><strong>Perubahan Iklim:</strong> Banjir, kekeringan, dan pemanasan global mengurangi produksi makanan.</li>
+            <li><strong>Ketidaksetaraan Sosial:</strong> Diskriminasi gender, ras, atau akses pendidikan memperburuk masalah ini.</li>
+            <li><strong>Pandemi dan Penyakit:</strong> Seperti COVID-19, yang mengganggu ekonomi dan distribusi makanan.</li>
+        </ul>
+        <p>Statistik: Menurut World Food Programme, lebih dari 828 juta orang mengalami food insecurity pada 2021.</p>
+        <img src="https://source.unsplash.com/400x200/?causes-food-insecurity" alt="Ilustrasi Penyebab">
+    </section>
+    
+    <section id="gejala">
+        <h2>Gejala Food Insecurity</h2>
+        <p>Gejala fisik dan sosial meliputi:</p>
+        <ul>
+            <li><strong>Kelaparan Kronis:</strong> Rasa lapar yang terus-menerus, terutama pada anak-anak.</li>
+            <li><strong>Malnutrisi:</strong> Kurangnya vitamin menyebabkan stunting, anemia, atau penyakit seperti scurvy.</li>
+            <li><strong>Masalah Kesehatan Mental:</strong> Stres, depresi, dan kecemasan karena ketidakpastian makanan.</li>
+            <li><strong>Penurunan Produktivitas:</strong> Anak-anak sulit belajar, orang dewasa kurang bekerja efektif.</li>
+        </ul>
+        <p>Contoh: Di negara berkembang, gejala ini sering terlihat pada komunitas pedesaan yang bergantung pada pertanian.</p>
+        <div class="infografis">
+            <img src="https://source.unsplash.com/400x200/?symptoms-food" alt="Infografis Gejala">
+        </div>
+    </section>
+    
+    <section id="pencegahan">
+        <h2>Pencegahan Food Insecurity</h2>
+        <p>Langkah pencegahan yang efektif:</p>
+        <ul>
+            <li><strong>Pendidikan dan Kesadaran:</strong> Mengajarkan masyarakat tentang pertanian berkelanjutan dan nutrisi.</li>
+            <li><strong>Program Pemerintah:</strong> Subsidi makanan, seperti program pangan di Indonesia (Rastra).</li>
+            <li><strong>Inovasi Teknologi:</strong> Gunakan irigasi modern dan teknologi AI untuk meningkatkan produksi makanan.</li>
+            <li><strong>Kemitraan Global:</strong> Dukungan dari organisasi seperti FAO dan UNICEF untuk program bantuan.</li>
+        </ul>
+        <p>Tips: Mulai dari rumah dengan mendukung petani lokal dan mengurangi limbah makanan.</p>
+        <button onclick="alert('Bagikan tips pencegahan ini!')">Bagikan di Media Sosial</button>
+    </section>
+    
+    <section id="penanganan">
+        <h2>Penanganan Food Insecurity</h2>
+        <p>Cara menangani food insecurity:</p>
+        <ul>
+            <li><strong>Bantuan Darurat:</strong> Distribusi makanan cepat dari organisasi seperti World Food Programme.</li>
+            <li><strong>Program Pengentasan Kemiskinan:</strong> Inisiatif seperti microfinance untuk membantu keluarga mandiri.</li>
+            <li><strong>Pertanian Berkelanjutan:</strong> Mendorong budidaya organik dan diversifikasi tanaman.</li>
+            <li><strong>Kebijakan Hukum:</strong> Undang-undang yang melindungi hak atas makanan, seperti di Perserikatan Bangsa-Bangsa.</li>
+        </ul>
+        <p>Contoh Sukses: Program Zero Hunger di Brasil yang mengurangi kemiskinan pangan secara signifikan.</p>
+        <img src="https://source.unsplash.com/400x200/?solutions-food" alt="Ilustrasi Penanganan">
+    </section>
+    
+    <section id="lainnya">
+        <h2>Lainnya: Dampak dan Studi Kasus</h2>
+        <p>Dampak food insecurity: Meningkatkan risiko penyakit, memperlambat pertumbuhan ekonomi, dan memperburuk ketidakadilan sosial. Studi kasus: Di Afrika Sub-Sahara, perubahan iklim menyebabkan 20% populasi mengalami kekurangan pangan. Tambahan: Infografis tentang statistik global dan video inspiratif tentang solusi.</p>
+        <div class="infografis">
+            <img src="https://source.unsplash.com/400x200/?impact-food" alt="Infografis Dampak">
+        </div>
+    </section>
+    
+    <section id="game">
+        <h2>Game Kuis: Pilih Makanan Food Insecurity</h2>
+        <p>Selamat datang di kuis interaktif! Pilih jawaban benar tentang makanan dan food insecurity. Temanya: "Pilih Makanan yang Terkait Food Insecurity". Ada 5 pertanyaan sederhana dengan feedback menarik.</p>
+        <div class="quiz-container">
+            <div id="quiz"></div>
+            <button id="nextBtn" onclick="nextQuestion()">Mulai Kuis</button>
+            <div id="feedback"></div>
+            <div id="score"></div>
+        </div>
+        
+        <script>
+            // JavaScript untuk game kuis sederhana
+            const questions = [
+                {
+                    question: "Apa pengertian food insecurity?",
+                    options: ["Kekurangan makanan yang aman", "Keamanan pangan yang berlebih", "Hanya masalah kelaparan sementara"],
+                    answer: 0 // Indeks jawaban benar
+                },
+                {
+                    question: "Mana yang merupakan penyebab utama food insecurity?",
+                    options: ["Kemiskinan", "Hujan deras", "Pesta makanan"],
+                    answer: 0
+                },
+                {
+                    question: "Gejala food insecurity yang umum adalah...",
+                    options: ["Malnutrisi", "Kelebihan berat badan", "Sering bepergian"],
+                    answer: 0
+                },
+                {
+                    question: "Cara pencegahan food insecurity adalah...",
+                    options: ["Program subsidi makanan", "Membuang makanan", "Mengabaikan petani"],
+                    answer: 0
+                },
+                {
+                    question: "Penanganan food insecurity melibatkan...",
+                    options: ["Distribusi bantuan makanan", "Meningkatkan konflik", "Mengurangi produksi"],
+                    answer: 0
+                }
+            ];
+            
+            let currentQuestion = 0;
+            let score = 0;
+            
+            function showQuestion() {
+                const quizDiv = document.getElementById('quiz');
+                quizDiv.innerHTML = '';
+                const q = questions[currentQuestion];
+                quizDiv.innerHTML += `<p class="quiz-question">${currentQuestion + 1}. ${q.question}</p>`;
+                q.options.forEach((option, index) => {
+                    quizDiv.innerHTML += `<button onclick="checkAnswer(${index})">${option}</button>`;
+                });
+            }
+            
+            function checkAnswer(selected) {
+                const correct = questions[currentQuestion].answer;
+                if (selected === correct) {
+                    score++;
+                    document.getElementById('feedback').innerHTML = '<p style="color: #FFB6C1;">Benar! Bagus sekali!</p>';
+                } else {
+                    document.getElementById('feedback').innerHTML = '<p style="color: #FFB6C1;">Salah, coba lagi!</p>';
+                }
+            }
+            
+            function nextQuestion() {
+                if (currentQuestion < questions.length - 1) {
+                    currentQuestion++;
+                    showQuestion();
+                    document.getElementById('feedback').innerHTML = '';
+                } else {
+                    document.getElementById('score').innerHTML = `<p>Skor Anda: ${score}/${questions.length}</p>`;
+                    document.getElementById('nextBtn').style.display = 'none';
+                }
+            }
+            
+            showQuestion(); // Mulai kuis
+        </script>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Edukasi Food Insecurity. Dibuat untuk tujuan pendidikan.</p>
+    </footer>
+</body>
+</html>
